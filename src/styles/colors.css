@@ -1,0 +1,41 @@
+
+:root {
+  --bg: #080719;
+  --bg-raised: #11102B;
+  --bg-tile: #211C46;
+  --bg-tile-hover: #342766;
+
+  --line: #33275C;
+  --line-active: #A855F7;
+
+  --text: #F5F3FF;
+  --text-dim: #B8B0D6;
+  --text-faint: #81779F;
+
+  --accent: #A855F7;
+  --accent-ink: #FFFFFF;
+
+  --learned: #00D68F;
+  --learned-ink: #041C16;
+
+  --danger: #FB4777;
+
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+  --glow: 0 0 18px rgba(168, 85, 247, 0.25);
+
+  --font: "Inter", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", monospace;
+
+  --tactic-initial-access: #E11D48;
+  --tactic-execution: #F97316;
+  --tactic-persistence: #EAB308;
+  --tactic-privilege-escalation: #00C875;
+  --tactic-defense-evasion: #06B6D4;
+  --tactic-credential-access: #2563EB;
+  --tactic-discovery: #4F46E5;
+  --tactic-lateral-movement: #7C3AED;
+  --tactic-collection: #A21CAF;
+  --tactic-command-control: #DB2777;
+  --tactic-exfiltration: #C026D3;
+  --tactic-impact: #6D28D9;
+}

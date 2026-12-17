@@ -1,0 +1,63 @@
+
+{
+  "reconnaissance": {
+    "name": "Keşif",
+    "description": "Saldırganların hedef hakkında bilgi toplaması."
+  },
+  "resource-development": {
+    "name": "Kaynak Geliştirme",
+    "description": "Saldırganların operasyonları için gerekli altyapı ve kaynakları hazırlaması."
+  },
+  "initial-access": {
+    "name": "İlk Erişim",
+    "description": "Hedef sisteme veya ağa ilk girişin sağlanması."
+  },
+  "execution": {
+    "name": "Yürütme",
+    "description": "Saldırganların hedef sistemde zararlı kod veya komut çalıştırması."
+  },
+  "persistence": {
+    "name": "Kalıcılık",
+    "description": "Saldırganların sistemde erişimlerini korumak için yöntemler oluşturması."
+  },
+  "privilege-escalation": {
+    "name": "Yetki Yükseltme",
+    "description": "Saldırganların mevcut erişim yetkilerini artırması."
+  },
+  "stealth": {
+    "name": "Gizlenme",
+    "description": "Saldırganların faaliyetlerini ve varlıklarını gizlemeye çalışması."
+  },
+  "defense-evasion": {
+    "name": "Savunmadan Kaçınma",
+    "description": "Güvenlik kontrollerini ve tespit mekanizmalarını aşmaya yönelik faaliyetler."
+  },
+  "credential-access": {
+    "name": "Kimlik Bilgilerine Erişim",
+    "description": "Parola ve diğer kimlik doğrulama bilgilerini ele geçirme girişimleri."
+  },
+  "discovery": {
+    "name": "Keşif ve Bilgi Toplama",
+    "description": "Saldırganların sistem, ağ ve hesaplar hakkında bilgi edinmesi."
+  },
+  "lateral-movement": {
+    "name": "Yanal Hareket",
+    "description": "Ağ içerisindeki diğer sistemlere geçiş yapılması."
+  },
+  "collection": {
+    "name": "Veri Toplama",
+    "description": "Hedef sistemlerden veya ağlardan verilerin toplanması."
+  },
+  "command-and-control": {
+    "name": "Komuta ve Kontrol",
+    "description": "Ele geçirilmiş sistemlerle saldırgan altyapısı arasında iletişim kurulması."
+  },
+  "exfiltration": {
+    "name": "Veri Sızdırma",
+    "description": "Toplanan verilerin hedef ortamın dışına aktarılması."
+  },
+  "impact": {
+    "name": "Etki",
+    "description": "Sistemlerin, verilerin veya hizmetlerin zarar görmesine yönelik faaliyetler."
+  }
+}
